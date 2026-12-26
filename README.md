@@ -11,6 +11,8 @@ Python GUI + STM32 + UART + DMA + PWM + ESP32-CAM + Wi-Fi + Live Video into a si
 
 It was built as a hands-on project to explore the integration of embedded hardware, desktop software, serial communication, networking, and real-time visual feedback.
 
+🖥️📽️YouTube video link:https://youtu.be/qHD8jX5M3lg
+
 📌 Project Overview
 
 This project creates a small remote-control and monitoring system for a servo motor.
@@ -556,4 +558,4 @@ Use:
 
 while observing the physical hardware through the live camera feed.
 
-🖥️📽️YouTube video link:https://youtu.be/qHD8jX5M3lg
+
