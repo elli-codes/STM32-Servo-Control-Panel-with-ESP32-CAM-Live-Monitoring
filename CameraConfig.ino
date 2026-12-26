@@ -35,8 +35,8 @@
 
 
 // Your laptop hotspot credentials
-const char *ssid = "ESP32Host";        // must match the SSID of your laptop hotspot
-const char *password = "12345678";     // same as the hotspot password
+const char *ssid = "ESP32";        // must match the SSID of your laptop hotspot
+const char *password = "1234";     // same as the hotspot password
 
 // ✅ Windows Hotspot network (192.168.137.x)
 IPAddress local_IP(192, 168, 137, 60); // choose any free IP, e.g. 50
